@@ -5,7 +5,7 @@ This chapter accompanies [`02_selection_and_hist.py`](02_selection_and_hist.py).
 In this stage you will:
 
 - choose cuts that retain the $ZH$ signal while rejecting $ZZ$ and $WW$ backgrounds;
-- normalise the samples to the expected FCC-ee luminosity (10.6 ab $^{-1}$);
+- normalise the samples to the expected FCC-ee luminosity (10.8 ab $^{-1}$);
 - produce histograms and a cut flow after each selection step.
 
 ## Choose the selection cuts
