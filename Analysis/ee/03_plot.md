@@ -14,7 +14,7 @@ outdir = "outputs/plots/"
 The luminosity, collision energy, and analysis text are used to annotate the figures:
 
 ```python
-intLumiLabel = "L = 10.6 ab^{-1}"
+intLumiLabel = "L = 10.8 ab^{-1}"
 energy = 240.0
 collider = "FCC-ee"
 ana_tex = "e^{+}e^{-} #rightarrow ZH #rightarrow #mu^{+}#mu^{-}b#bar{b}"
